@@ -1,10 +1,10 @@
 {
-  "version": "0.0.3",
-  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.3/ProjektBerlin_v0.0.3_Windows.zip",
-  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.3/ProjektBerlin_v0.0.3_Linux.AppImage",
-  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.3/ProjektBerlin_v0.0.3.love",
+  "version": "0.0.4",
+  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.4/ProjektBerlin_v0.0.4_Windows.zip",
+  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.4/ProjektBerlin_v0.0.4_Linux.AppImage",
+  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.4/ProjektBerlin_v0.0.4.love",
   "downloadUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/latest",
-  "changelog": "Naprawiono wyszukiwanie pokojow LAN, dodano podglad i kopiowanie IP:PORT w Lobby oraz auto-konfiguracje Online.",
+  "changelog": "Tryb Online z 4-znakowymi kodami pokoju i ostrzezeniem o wersji eksperymentalnej. Kody pokoju dla LAN i nowy uklad lobby w 2 kolumnach. Taktyczne AI botow: wslizgi, korzystanie z oslon i Wall-Kick. Interaktywny tutorial z klodkami i finalem 1v1.",
   "onlineHost": "psychic-hangs.tun.ply.gg",
   "onlinePort": 33488
 }
