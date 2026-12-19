@@ -1,5 +1,7 @@
 {
-  "version": "0.0.1",
+  "version": "0.0.2",
   "downloadUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/latest",
-  "changelog": "Pierwsza wersja Projektu Berlin"
+  "changelog": "Naprawiono wyszukiwanie pokojow LAN, dodano podglad i kopiowanie IP:PORT w Lobby oraz auto-konfiguracje Online.",
+  "onlineHost": "",
+  "onlinePort": 27020
 }
