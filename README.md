@@ -2,7 +2,6 @@
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20TrimUI-111111?style=flat-square)
 ![Engine](https://img.shields.io/badge/Engine-L%C3%96VE%2011.5%20(Lua)-222222?style=flat-square)
-![Version](https://img.shields.io/badge/Wersja-v0.0.1-b91c1c?style=flat-square)
 
 **Taktyczna strzelanka top-down w surowym, monochromatycznym stylu.**
 Biel kafelków, czerń garniturów i czerwień krwi jako jedyny kolor na arenie. Zaczynasz z pustymi rękami, zakładasz słuchawki i walczysz o przetrwanie w komorze testowej.
