@@ -5,6 +5,6 @@
   "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.3/ProjektBerlin_v0.0.3.love",
   "downloadUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/latest",
   "changelog": "Naprawiono wyszukiwanie pokojow LAN, dodano podglad i kopiowanie IP:PORT w Lobby oraz auto-konfiguracje Online.",
-  "onlineHost": "",
-  "onlinePort": 27020
+  "onlineHost": "psychic-hangs.tun.ply.gg",
+  "onlinePort": 33488
 }
