@@ -1,10 +1,10 @@
 {
-  "version": "0.0.5",
-  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.5/ProjektBerlin_Windows.zip",
-  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.5/ProjektBerlin_Linux.AppImage",
-  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.5/ProjektBerlin.love",
+  "version": "0.0.6",
+  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.6/ProjektBerlin_Windows.zip",
+  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.6/ProjektBerlin_Linux.AppImage",
+  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.6/ProjektBerlin.love",
   "downloadUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/latest",
-  "changelog": "Tryb Online z 4-znakowymi kodami pokoju i ostrzezeniem o wersji eksperymentalnej. Kody pokoju dla LAN i nowy uklad lobby w 2 kolumnach. Taktyczne AI botow: wslizgi, korzystanie z oslon i Wall-Kick. Interaktywny tutorial z klodkami i finalem 1v1.",
+  "changelog": "Agonia rannych, przebudowana krew i gore, ragdolle reagujace na sciany. Nowe warianty dzwiekow strzalow, krokow i trafien. Styl noir w menu i lobby. Nowe celowanie padem i przebudowane ustawienia.",
   "onlineHost": "psychic-hangs.tun.ply.gg",
   "onlinePort": 33488
 }
