@@ -1,10 +1,10 @@
 {
-  "version": "0.0.6",
-  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.6/ProjektBerlin_Windows.zip",
-  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.6/ProjektBerlin_Linux.AppImage",
-  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.6/ProjektBerlin.love",
+  "version": "0.0.7",
+  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.7/ProjektBerlin_Windows.zip",
+  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.7/ProjektBerlin_Linux.AppImage",
+  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.7/ProjektBerlin.love",
   "downloadUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/latest",
-  "changelog": "Agonia rannych, przebudowana krew i gore, ragdolle reagujace na sciany. Nowe warianty dzwiekow strzalow, krokow i trafien. Styl noir w menu i lobby. Nowe celowanie padem i przebudowane ustawienia.",
+  "changelog": "Kampania TAKT-09 z 5 rozdzialami, Epinefryna i Morfina, APARAT z klipami rekordow, Skala Interfejsu oraz opcje optymalizacji FPS.",
   "onlineHost": "psychic-hangs.tun.ply.gg",
   "onlinePort": 33488
 }
