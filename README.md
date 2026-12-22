@@ -1,46 +1,55 @@
-# PROJEKT BERLIN
+# Projekt Berlin
 
-![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20TrimUI-111111?style=flat-square)
-![Engine](https://img.shields.io/badge/Engine-L%C3%96VE%2011.5%20(Lua)-222222?style=flat-square)
+**Aktualna wersja:** `v0.0.8`
 
-**Taktyczna strzelanka top-down w surowym, monochromatycznym stylu.**
-Biel kafelków, czerń garniturów i czerwień krwi jako jedyny kolor na arenie. Zaczynasz z pustymi rękami, zakładasz słuchawki i walczysz o przetrwanie w komorze testowej.
+Taktyczna strzelanka top-down CQB utrzymana w surowej, monochromatycznej estetyce noir, stworzona na silniku **LÖVE 11.5**. Szybkie starcia w ciasnych pomieszczeniach, walka na zasadzie **1 HP** w Kampanii, wsparcie dla gry wieloosobowej oraz pełna obsługa PC, Linuxa, konsol przenośnych i Androida.
 
 ---
 
-## Pobierz najnowszą wersję
+## Pobieranie (`v0.0.8`)
 
-Gotowe paczki do uruchomienia bez instalowania dodatkowych silników (Windows `.exe`, Linux `.AppImage` oraz `.love`) znajdziesz w zakładce wydań:
-
-👉 **[Pobierz PROJEKT BERLIN (Latest Release)](https://github.com/nestking1234567890/projekt-berlin/releases/latest)**
-
----
-
-## Główne cechy gry
-
-* **Start z pustymi rękami (Scavenging)** — na starcie rundy masz wyłącznie pięści i odtwarzacz MP3. Broń, noże, granaty, kamizelki i amunicję podnosisz ręcznie z podłogi lub po pokonanych rywalach.
-* **Ścisły system 3 slotów** — Slot 1: broń palna (pistolet, jednopociskowa strzelba, jednostrzałowa snajperka 1-shot), Slot 2: nóż taktyczny (1-hit z bliska) lub granat, Slot 3: odtwarzacz MP3. Zero broni automatycznych.
-* **Taktyczna walka i kamizelka `-1`** — precyzyjne strefy trafień (głowa, tułów, kończyny), kamizelka pochłaniająca pierwszy strzał w klatkę, fizyczny odrzut kamery, system osłon z automatycznym wychylaniem (Auto-Peek) oraz parkour.
-* **Wbudowany odtwarzacz MP3** — działający w trakcie gry pikselowy iPod obsługujący własne pliki muzyczne.
-* **Inteligentne boty i Multiplayer** — tryb gry z botami (korzystającymi z osłon, parkouru i unikającymi nożowników), własny kreator map z synchronizacją oraz rozgrywka wieloosobowa (LAN / Online).
-* **Pełne wsparcie dla PC i padów** — stworzone z myślą o klawiaturze + myszy oraz konsolkach z ekranem 1280×720 (np. TrimUI Smart Pro S).
-
----
-
-## Szybki start
-
-| System | Plik z Releases | Jak odpalić |
+| Platforma | Bezpośredni link | Uwagi |
 | :--- | :--- | :--- |
-| **Windows (64-bit)** | `ProjektBerlin_v*_Windows.zip` | Rozpakuj cały folder i uruchom `ProjektBerlin.exe` |
-| **Linux (64-bit)** | `ProjektBerlin_v*_Linux.AppImage` | Nadaj `chmod +x` i uruchom dwuklikiem lub z terminala |
-| **TrimUI / LÖVE 11.5** | `ProjektBerlin_v*.love` | Uruchom przez `love ProjektBerlin_v*.love` |
+| **Android** | [ProjektBerlin_Android.apk](https://github.com/nestking1234567890/projekt-berlin/releases/latest/download/ProjektBerlin_Android.apk) | Sterowanie dotykowe + auto-obsługa padów Bluetooth |
+| **Windows (64-bit)** | [ProjektBerlin_Windows.zip](https://github.com/nestking1234567890/projekt-berlin/releases/latest/download/ProjektBerlin_Windows.zip) | Wypakuj cały folder i uruchom `ProjektBerlin.exe` |
+| **Linux (64-bit)** | [ProjektBerlin_Linux.AppImage](https://github.com/nestking1234567890/projekt-berlin/releases/latest/download/ProjektBerlin_Linux.AppImage) | Nadaj `chmod +x` i uruchom |
+| **LÖVE 11.5 / Handheldy** | [ProjektBerlin.love](https://github.com/nestking1234567890/projekt-berlin/releases/latest/download/ProjektBerlin.love) | Wymaga silnika LÖVE 11.5 (m.in. TrimUI Smart Pro S) |
+
+Wszystkie wydania i lista zmian: [Releases](https://github.com/nestking1234567890/projekt-berlin/releases)
 
 ---
 
-## Sterowanie i pierwsze uruchomienie
+## Główne elementy gry
 
-Przy pierwszym włączeniu gra automatycznie przeprowadzi Cię przez krótki, interaktywny **Tutorial** dopasowany do Twojego urządzenia (PC lub pad). Pełną listę skrótów i ustawień celownika znajdziesz w każdej chwili w **Ustawienia → Sterowanie**.
+* **Kampania `TAKT-09` (5 Rozdziałów):** ciasne mikropokoje CQB z zasadą 1 HP, timerem startującym przy pierwszym ruchu i zróżnicowanymi przeciwnikami (pistolety, noże, strzelby, SMG).
+* **Tryby rozgrywki:** szybkie mecze z botami, **Online / LAN**, Centrum Szkoleniowe z Szafą Zbrojowni oraz wbudowany Kreator Map.
+* **Przedmioty taktyczne:** `Epinefryna` (spowolnienie czasu w grze solo i Kampanii) oraz `Morfina` (tymczasowy bufor obrażeń dostępny również w Online i LAN).
+* **Archiwum `APARAT`:** galeria Polaroidów z wygranych meczów oraz automatycznie zapisywane klipy z rekordowych przejść pokoi w Kampanii.
+* **Wbudowany odtwarzacz MP3:** obsługa własnej playlisty zsynchronizowanej z tempem rozgrywki w Kampanii.
+* **Dopasowanie do sprzętu:** skalowanie interfejsu (`AUTO`, `x1–x4`) oraz modułowe presety optymalizacji FPS (`PEŁNA`, `LAPTOP`, `KONSOLA`, `WŁASNA`).
 
 ---
 
-*made by **melozo***
+## Jak uruchomić
+
+### Android
+1. Pobierz `ProjektBerlin_Android.apk` bezpośrednio na telefon.
+2. Otwórz plik i zezwól na instalację z tego źródła.
+3. Tryb strzelania (`PRZYCISK` lub `GAŁKA`) zmienisz w `USTAWIENIA -> STEROWANIE`. Podłączenie pada Bluetooth automatycznie ukrywa przyciski dotykowe.
+
+### Windows
+1. Pobierz i rozpakuj `ProjektBerlin_Windows.zip` (nie uruchamiaj pliku ze środka archiwum).
+2. Uruchom `ProjektBerlin.exe`. Jeśli pojawi się komunikat Windows SmartScreen, kliknij *Więcej informacji → Uruchom mimo to*.
+
+### Linux
+```bash
+chmod +x ProjektBerlin_Linux.AppImage
+./ProjektBerlin_Linux.AppImage
+```
+
+---
+
+## Aktualizacje
+
+* **Windows / Linux:** gra posiada wbudowany updater — po wyjściu nowej wersji wystarczy uruchomić grę i kliknąć **ZAKTUALIZUJ TERAZ**.
+* **Android:** pobierz najnowszą paczkę `ProjektBerlin_Android.apk` ze strony wydań i zainstaluj jako aktualizację bez odinstalowywania gry (zachowasz zapisy i nagrania).
