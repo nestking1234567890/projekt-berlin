@@ -1,11 +1,11 @@
 {
-  "version": "0.0.7",
-  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.7/ProjektBerlin_Windows.zip",
-  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.7/ProjektBerlin_Linux.AppImage",
-  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.7/ProjektBerlin.love",
-  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.7/ProjektBerlin_Android.apk",
+  "version": "0.0.9",
+  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.9/ProjektBerlin_Windows.zip",
+  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.9/ProjektBerlin_Linux.AppImage",
+  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.9/ProjektBerlin.love",
+  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.9/ProjektBerlin_Android.apk",
   "downloadUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/latest",
-  "changelog": "Kampania TAKT-09 z 5 rozdzialami, Epinefryna i Morfina, APARAT z klipami rekordow, Skala Interfejsu oraz opcje optymalizacji FPS.",
+  "changelog": "Edytor ukladu dotykowego w Centrum Szkoleniowym, blokada galek, 3-poziomowe wspomaganie celowania, tryb strzalu PUSC, sciagawka sterowania mobilnego i 6-stopniowe presety optymalizacji grafiki.",
   "onlineHost": "psychic-hangs.tun.ply.gg",
   "onlinePort": 33488
 }
