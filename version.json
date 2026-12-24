@@ -1,12 +1,12 @@
 {
-  "version": "0.0.11",
-  "size": 2722254,
-  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.11/ProjektBerlin_Windows.zip",
-  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.11/ProjektBerlin_Linux.AppImage",
-  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.11/ProjektBerlin.love",
-  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.11/ProjektBerlin_Android.apk",
+  "version": "0.0.12",
+  "size": 2794537,
+  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.12/ProjektBerlin_Windows.zip",
+  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.12/ProjektBerlin_Linux.AppImage",
+  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.12/ProjektBerlin.love",
+  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.12/ProjektBerlin_Android.apk",
   "downloadUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/latest",
-  "changelog": "Edytor ukladu dotykowego w Centrum Szkoleniowym, blokada galek, 3-poziomowe wspomaganie celowania, tryb strzalu PUSC, sciagawka sterowania mobilnego i 6-stopniowe presety optymalizacji grafiki.",
+  "changelog": "Dodano 4 nowe rozdzialy kontynuujace historie bezposrednio po Rozdziale VIII - zejdz w glab tajnego kompleksu laboratoryjnego (Strefa Ochrony, Kwarantanna, Sektor Badawczy oraz Laboratorium Glowne); Kazdy z nowych rozdzialow wprowadza inna, niepowtarzajaca sie bron dopasowana do ukladu mapy...",
   "onlineHost": "psychic-hangs.tun.ply.gg",
   "onlinePort": 33488
 }
