@@ -1,12 +1,12 @@
 {
-  "version": "0.0.14",
-  "size": 2862318,
-  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.14/ProjektBerlin_Windows.zip",
-  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.14/ProjektBerlin_Linux.AppImage",
-  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.14/ProjektBerlin.love",
-  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.14/ProjektBerlin_Android.apk",
+  "version": "0.0.15",
+  "size": 2865259,
+  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.15/ProjektBerlin_Windows.zip",
+  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.15/ProjektBerlin_Linux.AppImage",
+  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.15/ProjektBerlin.love",
+  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.15/ProjektBerlin_Android.apk",
   "downloadUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/latest",
-  "changelog": "Poprawka crasha: naprawiono blad powodujacy wylaczenie gry podczas wczytywania wybranych lokacji w kampanii; Stabilnosc: dodano dodatkowe zabezpieczenia przy generowaniu struktur i cieni na mapach.",
+  "changelog": "Sekcja Telefon: zmieniono nazwe dawnego \"Aparatu\" na \"Telefon\" w menu oraz w naglowku sekcji i dodano nowa pikselowa ikone telefonu w menu glownym; Przewijanie nagran na telefonie: dodano plynne przewijanie palcem oraz przyciski strzalek na pasku nagran z rozdzialow, zapewniajac pelny dostep do...",
   "onlineHost": "psychic-hangs.tun.ply.gg",
   "onlinePort": 33488
 }
