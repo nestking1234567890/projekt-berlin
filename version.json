@@ -1,12 +1,12 @@
 {
-  "version": "0.0.13",
-  "size": 2861384,
-  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.13/ProjektBerlin_Windows.zip",
-  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.13/ProjektBerlin_Linux.AppImage",
-  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.13/ProjektBerlin.love",
-  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.13/ProjektBerlin_Android.apk",
+  "version": "0.0.14",
+  "size": 2862318,
+  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.14/ProjektBerlin_Windows.zip",
+  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.14/ProjektBerlin_Linux.AppImage",
+  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.14/ProjektBerlin.love",
+  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.14/ProjektBerlin_Android.apk",
   "downloadUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/latest",
-  "changelog": "System zniszczen otoczenia: niszczalne sciany (RPG-7, granaty, butle z gazem), filary, kruche obiekty oraz drzwi z automatycznym rozpadem po zniszczeniu scian nosnych. Dodano 4 poziomy szczegolowosci w Ustawieniach, uczciwy dym oraz pelna synchronizacje w trybie Online; Taktyczne AI: przeciwnicy...",
+  "changelog": "Poprawka crasha: naprawiono blad powodujacy wylaczenie gry podczas wczytywania wybranych lokacji w kampanii; Stabilnosc: dodano dodatkowe zabezpieczenia przy generowaniu struktur i cieni na mapach.",
   "onlineHost": "psychic-hangs.tun.ply.gg",
   "onlinePort": 33488
 }
