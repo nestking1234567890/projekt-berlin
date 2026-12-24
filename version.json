@@ -1,12 +1,12 @@
 {
-  "version": "0.0.12",
-  "size": 2794537,
-  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.12/ProjektBerlin_Windows.zip",
-  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.12/ProjektBerlin_Linux.AppImage",
-  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.12/ProjektBerlin.love",
-  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.12/ProjektBerlin_Android.apk",
+  "version": "0.0.13",
+  "size": 2861384,
+  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.13/ProjektBerlin_Windows.zip",
+  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.13/ProjektBerlin_Linux.AppImage",
+  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.13/ProjektBerlin.love",
+  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.13/ProjektBerlin_Android.apk",
   "downloadUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/latest",
-  "changelog": "Dodano 4 nowe rozdzialy kontynuujace historie bezposrednio po Rozdziale VIII - zejdz w glab tajnego kompleksu laboratoryjnego (Strefa Ochrony, Kwarantanna, Sektor Badawczy oraz Laboratorium Glowne); Kazdy z nowych rozdzialow wprowadza inna, niepowtarzajaca sie bron dopasowana do ukladu mapy...",
+  "changelog": "System zniszczen otoczenia: niszczalne sciany (RPG-7, granaty, butle z gazem), filary, kruche obiekty oraz drzwi z automatycznym rozpadem po zniszczeniu scian nosnych. Dodano 4 poziomy szczegolowosci w Ustawieniach, uczciwy dym oraz pelna synchronizacje w trybie Online; Taktyczne AI: przeciwnicy...",
   "onlineHost": "psychic-hangs.tun.ply.gg",
   "onlinePort": 33488
 }
