@@ -1,12 +1,12 @@
 {
-  "version": "0.0.15",
-  "size": 2865259,
-  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.15/ProjektBerlin_Windows.zip",
-  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.15/ProjektBerlin_Linux.AppImage",
-  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.15/ProjektBerlin.love",
-  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.15/ProjektBerlin_Android.apk",
+  "version": "0.0.16",
+  "size": 3498021,
+  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.16/ProjektBerlin_Windows.zip",
+  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.16/ProjektBerlin_Linux.AppImage",
+  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.16/ProjektBerlin.love",
+  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.16/ProjektBerlin_Android.apk",
   "downloadUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/latest",
-  "changelog": "Sekcja Telefon: zmieniono nazwe dawnego \"Aparatu\" na \"Telefon\" w menu oraz w naglowku sekcji i dodano nowa pikselowa ikone telefonu w menu glownym; Przewijanie nagran na telefonie: dodano plynne przewijanie palcem oraz przyciski strzalek na pasku nagran z rozdzialow, zapewniajac pelny dostep do...",
+  "changelog": "Otwarcie Aktu II - Odwet: pierwsze 12 pelnych rozdzialow (II-1 do II-12) z wlasna teczka, oddzielnymi statystykami i rosnaca krzywa wyzwania; Nowy system Zadan Fabularnych (24 kontrakty podzielone na Akt I, Akt II i wyzwania mistrzowskie) z dyskretnymi powiadomieniami i 3 unikatowymi...",
   "onlineHost": "psychic-hangs.tun.ply.gg",
   "onlinePort": 33488
 }
