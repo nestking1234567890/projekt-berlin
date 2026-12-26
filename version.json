@@ -1,12 +1,12 @@
 {
-  "version": "0.0.16",
-  "size": 3498021,
-  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.16/ProjektBerlin_Windows.zip",
-  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.16/ProjektBerlin_Linux.AppImage",
-  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.16/ProjektBerlin.love",
-  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.16/ProjektBerlin_Android.apk",
+  "version": "0.0.17",
+  "size": 4222142,
+  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.17/ProjektBerlin_Windows.zip",
+  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.17/ProjektBerlin_Linux.AppImage",
+  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.17/ProjektBerlin.love",
+  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.17/ProjektBerlin_Android.apk",
   "downloadUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/latest",
-  "changelog": "Otwarcie Aktu II - Odwet: pierwsze 12 pelnych rozdzialow (II-1 do II-12) z wlasna teczka, oddzielnymi statystykami i rosnaca krzywa wyzwania; Nowy system Zadan Fabularnych (24 kontrakty podzielone na Akt I, Akt II i wyzwania mistrzowskie) z dyskretnymi powiadomieniami i 3 unikatowymi...",
+  "changelog": "Przeprojektowano cale UI w surowym stylu noir z przestrzennymi napisami 3D, pozioma poswiata i efektem starego monitora CRT; Odswiezono Menu Glowne (Kampania przeniesiona na 1. miejsce, uporzadkowany uklad, logo na dole, dyskretny mini-pasek MP3), Intro (szybki fade-in obu plansz), Pauze...",
   "onlineHost": "psychic-hangs.tun.ply.gg",
   "onlinePort": 33488
 }
