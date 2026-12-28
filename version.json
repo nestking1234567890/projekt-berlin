@@ -1,12 +1,12 @@
 {
-  "version": "0.0.18",
-  "size": 4226133,
-  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.18/ProjektBerlin_Windows.zip",
-  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.18/ProjektBerlin_Linux.AppImage",
-  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.18/ProjektBerlin.love",
-  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.0.18/ProjektBerlin_Android.apk",
+  "version": "0.1.0",
+  "size": 7779647,
+  "windowsUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.1.0/ProjektBerlin_Windows.zip",
+  "linuxUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.1.0/ProjektBerlin_Linux.AppImage",
+  "loveUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.1.0/ProjektBerlin.love",
+  "androidUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/download/v0.1.0/ProjektBerlin_Android.apk",
   "downloadUrl": "https://github.com/nestking1234567890/projekt-berlin/releases/latest",
-  "changelog": "Wdrozono siatke przestrzenna dla kolizji i raycastow, drastycznie ograniczajac liczbe testow scian na duzych mapach przy zachowaniu identycznej fizyki, trafien, dzialania drzwi i zniszczen; Zoptymalizowano szukanie schronienia przez TAKT-07 przez wczesne odrzucanie slabszych pozycji, eliminujac...",
+  "changelog": "Discord Rich Presence (PC): gra automatycznie wyswietla na profilu Discord aktualny status (menu glowne, wyposazenie, Kampania TAKT-09 wraz z rozdzialem, potyczka z trybem i mapa, lobby oraz mecze LAN i Online) razem z ikona oraz czasem sesji; Obsluga wielu klientow Windows i Linux: lokalna...",
   "onlineHost": "psychic-hangs.tun.ply.gg",
   "onlinePort": 33488
 }
